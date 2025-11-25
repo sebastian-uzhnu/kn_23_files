@@ -1,0 +1,14 @@
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/bin/Debug/net8.0/ConsoleApp24
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/bin/Debug/net8.0/ConsoleApp24.deps.json
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/bin/Debug/net8.0/ConsoleApp24.runtimeconfig.json
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/bin/Debug/net8.0/ConsoleApp24.dll
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/bin/Debug/net8.0/ConsoleApp24.pdb
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ConsoleApp24.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ConsoleApp24.AssemblyInfoInputs.cache
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ConsoleApp24.AssemblyInfo.cs
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ConsoleApp24.csproj.CoreCompileInputs.cache
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ConsoleApp24.dll
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/refint/ConsoleApp24.dll
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ConsoleApp24.pdb
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ConsoleApp24.genruntimeconfig.cache
+/Users/sebastian/Documents/Projects/Rider/ConsoleApp24/ConsoleApp24/obj/Debug/net8.0/ref/ConsoleApp24.dll
